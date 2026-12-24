@@ -1,0 +1,16 @@
+services:
+  receptor:
+    build: .
+    command: python receptor_b.py
+    ports:
+      - "5001:5001"
+
+  integrador:
+    build: .
+    command: python integrador.py
+    environment:
+      - URL_EMPRESA_B=http://receptor:5001/api/recibir-factura
+    depends_on:
+      - receptor
+    volumes:
+      - ./reporte_integracion.log:/app/reporte_integracion.log

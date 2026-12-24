@@ -1,0 +1,23 @@
+[
+  {
+    "id_pedido": "2001",
+    "cliente": "Grupo Alfa",
+    "rfc": "GAL120304XYZ",
+    "monto_total": 2750.00,
+    "moneda": "MXN"
+  },
+  {
+    "id_pedido": "2002",
+    "cliente": "Servicios Beta",
+    "rfc": "SBE980715ABC",
+    "monto_total": -500.00,
+    "moneda": "MXN"
+  },
+  {
+    "id_pedido": "2003",
+    "cliente": "Comercial Gamma",
+    "rfc": "CGA051122MNO",
+    "monto_total": 6120.40,
+    "moneda": "MXN"
+  }
+]

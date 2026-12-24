@@ -1,0 +1,5 @@
+id_pedido,cliente,rfc,monto_total,moneda
+1001,Comercializadora Sol,CSO890123ABC,1500.50,MXN
+1002,Distribuidora Norte,DNO950412XYZ,3200.00,MXN
+1003,Tienda Sin RFC,,890.00,MXN
+1004,Supermercado Central,SCE010815MNO,4500.75,MXN
