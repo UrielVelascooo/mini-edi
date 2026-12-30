@@ -23,6 +23,5 @@ jobs:
       - name: Construir imagen de Docker
         run: docker build -t mini-edi:test .
 
-      :
       - name: Ejecutar pruebas con pytest
-         run: docker run --rm mini-edi:test pytest
+        run: docker run --rm mini-edi:test pytest
