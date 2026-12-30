@@ -23,6 +23,6 @@ jobs:
       - name: Construir imagen de Docker
         run: docker build -t mini-edi:test .
 
-      # Cuando agregues tests/test_integrador.py, descomenta estas 2 líneas:
-      # - name: Ejecutar pruebas con pytest
-      #   run: docker run --rm mini-edi:test pytest
+      :
+      - name: Ejecutar pruebas con pytest
+         run: docker run --rm mini-edi:test pytest
